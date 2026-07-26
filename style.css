@@ -1,0 +1,231 @@
+*{
+    margin: 0px;
+}
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items:center;
+    background-color: #7600bc;
+    color: white;
+    font-family: sans-serif;
+    padding: 20px 20px 20px 20px;
+    height: 100px;
+}
+p {
+    display: inline;
+}
+img {
+    width: 25px;
+}
+.contact-details {
+    display: flex;
+}
+.topmenu {
+    font-size: 20px;
+    text-decoration: none;
+    color: rgb(222,222,222);
+    padding-left: 30px;
+}
+a:hover {
+    text-decoration:underline;
+    color: white;
+    font-size: 20px;
+    font-weight: bolder;
+}
+#about-me {
+    display: flex;
+}
+#about-me p{
+    font-size: 35px;
+}
+#about-me h3{
+    font-size: 50px;
+}
+.gif_image {
+    width: 600px;
+}
+.intro {
+    display: flex;
+}
+.intro h3 {
+    font-family: sans-serif;
+    font-size: 60px;
+    color: #7600bc;
+}
+.intro img {
+    width: 50px;
+}
+.bio-details {
+    font-family: sans-serif;
+    font-size: 35px;
+    text-align: justify;
+}
+.bio {
+    padding: 50px;
+}
+.skill-box {
+    height: 350px;
+    width: 300px;
+    border: 2px solid gray;
+    border-radius: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    font-family: sans-serif;
+    box-shadow: 2px 2px 10px 0px gray;
+}
+.skill-box h4 {
+    font-size: 15px;
+}
+.skill-box p {
+    font-size: 24px;
+}
+.skill-box img {
+    width: 150px;
+}
+.skills-container {
+    display: flex;
+    column-gap: 30px;
+    row-gap: 30px;
+    flex-wrap: wrap;
+}
+#skills h1 {
+    font-family: sans-serif;
+    font-size: 60px;
+    color:#7600bc;
+    font-style: bold;
+    margin-bottom: 30px;
+}
+#skills {
+    margin: 50px 100px 50px 100px;
+}
+#projects {
+    margin: 50px 100px 50px 100px;
+}
+#projects h1 {
+    font-family: sans-serif;
+    font-size: 60px;
+    color: #7600bc;
+    font-style: bold;
+    margin-bottom: 30px;
+}
+#projects h2 {
+    font-family: sans-serif;
+    font-size: 50px;
+}
+#projects p {
+    font-size: 30px;
+}
+.para {
+    margin-top: 10px;
+    margin-left: 100px;
+    font-size: 35px;
+    margin-bottom: 20px;
+}
+hr {
+    margin: 10px 200px 10px 200px;
+}
+.skills-box {
+    height: 350;
+    width: 300px;
+    border: 2px solid gray;
+    border-radius: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    font-family: sans-serif;
+    box-shadow: 2px 2px 10px 0px gray;
+}
+.skill-box h4 {
+    font-size: 30px;
+}
+.skill-box p {
+    font-size: 24px;
+}
+.skill-box img {
+    width: 200px;
+}
+.skills-container {
+    display: flex;
+    column-gap: 30px;
+    row-gap: 30px;
+    flex-wrap: wrap;
+}
+#skills h1 {
+    font-family: sans-serif;
+    font-size: 60px;
+    color: #7600bc;
+    font-style: bold;
+    margin-bottom: 30px;
+}
+#skills {
+    margin: 50px 100px 50px 100px;
+}
+#certifications {
+    margin: 50px 100px 50px 100px;
+}
+#certifications h1{
+    font-family: sans-serif;
+    font-size: 60px;
+    color:#7600bc;
+    font-style: bold;
+    margin-bottom: 30px;
+}
+.btn {
+    background-color: #7600bc;
+    margin-left: 180px;
+    color: white;
+    border-radius: 6px;
+}
+.btn:hover {
+    background-color: #7700bc;
+}
+.cer {
+    margin-top: 10px;
+    margin-left: 100px;
+    font-size: 35px;
+    margin-bottom: 20px;
+}
+hr {
+    margin: 10px 200px 10px 200px;
+}
+#education {
+    margin: 50px 100px 50px 100px;
+}
+#education h1  {
+    font-family: sans-serif;
+    font-size: 80px;
+    color :#7600bc;
+    font-style: bold;
+    margin-bottom: 30px;
+}
+.edu {
+    margin-left: 100px;
+    font-size: 35px;
+}
+.edu p {
+    margin-bottom: 20px;
+    padding: 70px 5px 70px 40px;
+}
+#internship {
+    margin: 50px 100px 50px 100px;
+}
+#internship h1{
+    font-family: sans-serif;
+    font-size: 80px;
+    color:#7600bc;
+    font-style: bold;
+    margin-bottom: 30px;
+}
+#internship h2{
+    font-family: sans-serif;
+    font-size: 40px;
+}
+.intern {
+    margin-top: 10px;
+    margin-left: 100px;
+    font-size: 35px;
+    margin-bottom: 20px;
+}
